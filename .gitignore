@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# AI-generated
+CLAUDE.md
+.claude/
+
+# Model weights (too large for git)
+Model/*.pth
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
